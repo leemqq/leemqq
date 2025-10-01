@@ -6,7 +6,7 @@
 - 🌱 Learning: **High-scale system design (Alex Xu style)**  
 - ⚡ Tech stack: `Python` `Django` `FastAPI` `Postgres` `Docker` `Next.js`  
 - 💬 Ask me about: scaling microservices, AI agents, SEO for business  
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/yourprofile) | [Website](https://thuexeminhkhoi.vn)  
+- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/leemqq)
 
 ---
 
